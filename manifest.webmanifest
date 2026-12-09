@@ -1,0 +1,15 @@
+{
+  "name": "CutReceipt – split the bill",
+  "short_name": "CutReceipt",
+  "description": "Photograph a receipt, split it with friends, everyone gets a slip with a payment QR code.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f2ee",
+  "theme_color": "#ff5a36",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ],
+  "share_target": { "action": "./", "method": "GET", "params": { "title": "title" } }
+}
