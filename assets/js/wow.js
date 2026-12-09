@@ -105,7 +105,12 @@ export function initTransition() {
 
   document.addEventListener('click', (e) => {
     const a = e.target.closest('a[data-project][href]');
-    if (!a || reduce.matches) return;
+    if (!a) return;
+    // V predogledu (stran v okvirju, npr. artifact) brskalnik ne dovoli preskoka na drugo domeno v istem okviru:
+    // aplikacijo zato odpremo v novem zavihku. Na pravi strani ostane prehod v istem zavihku.
+    let framed = false; try { framed = window.self !== window.top; } catch (x) { framed = true; }
+    if (framed && e.button === 0) { e.preventDefault(); window.open(a.href, '_blank', 'noopener'); return; }
+    if (reduce.matches) return;
     if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target === '_blank') return;
     e.preventDefault();
     const href = a.href;

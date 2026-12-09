@@ -1,7 +1,7 @@
 // Podstran izdelka: /izdelki/<id>/ . Vsebina pride iz catalog.json (projekt.page), manjkajoče se dopolni
 // iz osnovnih podatkov projekta. Datoteke podstrani ustvari tools/make-pages.py.
 import { detectLang, setLang, t, pick, getLang } from './i18n.js';
-import { loadCatalog, catalog, byId, typeOf, badges, desc } from './catalog.js';
+import { loadCatalog, catalog, byId, typeOf, badges, desc, appUrl } from './catalog.js';
 import { h, bannerCard } from './render.js';
 import { initMenu, initActions } from './ui.js';
 import { initView } from './view.js';
@@ -9,6 +9,13 @@ import { initTheme } from './theme.js';
 import { initMusic } from './music.js';
 
 const $ = (id) => document.getElementById(id);
+
+// V predogledu (okvir) odpremo aplikacijo v novem zavihku, ker okvir ne sme preskočiti na drugo domeno.
+document.addEventListener('click', (e) => {
+  const a = e.target.closest('a[data-project][href]');
+  let framed = false; try { framed = window.self !== window.top; } catch (x) { framed = true; }
+  if (a && framed && e.button === 0) { e.preventDefault(); window.open(a.href, '_blank', 'noopener'); }
+});
 const ICONS = {
   users: '<path d="M16 19v-1a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v1"/><circle cx="9" cy="7" r="4"/><path d="M22 19v-1a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/>',
   flow: '<path d="M3 12h4l3-8 4 16 3-8h4"/>',
@@ -81,7 +88,7 @@ function render(p) {
   const mixed = kinds.size > 1;
 
   const about = (page.about ? pick(page.about) : null) || [desc(p)];
-  const others = catalog().projects.filter((x) => x.id !== p.id && x.screens).sort((a, b) => (b.category === p.category) - (a.category === p.category)).slice(0, 4);
+  const others = [...new Map(catalog().projects.filter((x) => x.id !== p.id && x.status === 'live').map((x) => [x.id, x])).values()].sort((a, b) => (b.category === p.category) - (a.category === p.category));
 
   main.replaceChildren(
     // 1. Naslovni del
@@ -98,7 +105,7 @@ function render(p) {
           h('p', { class: 'p-tagline', text: page.tagline ? pick(page.tagline) : desc(p) }),
           page.tagline ? h('p', { class: 'p-desc', text: desc(p) }) : null,
           h('div', { class: 'p-cta' },
-            live ? h('a', { class: 'btn btn-lg p-play', href: p.path, 'data-project': p.id, text: p.type === 'game' ? t('product.play') : t('product.openApp') })
+            live ? h('a', { class: 'btn btn-lg p-play', href: appUrl(p), 'data-project': p.id, text: p.type === 'game' ? t('product.play') : t('product.openApp') })
                  : h('span', { class: 'btn btn-lg p-soon', 'aria-disabled': 'true', text: t('product.soonBtn') }),
             h('a', { class: 'btn btn-outline btn-lg', href: './#kontakt', text: t('product.similar') }))
         ),
