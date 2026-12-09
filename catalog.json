@@ -1,0 +1,908 @@
+{
+  "schema": 1,
+  "site": {
+    "version": "1.9.3",
+    "newDays": 30
+  },
+  "types": {
+    "game": {
+      "label": {
+        "sl": "Igra",
+        "en": "Game"
+      },
+      "accent": "#E58FB5",
+      "tint": "#221A1E"
+    },
+    "app": {
+      "label": {
+        "sl": "Aplikacija",
+        "en": "App"
+      },
+      "accent": "#5CC8C2",
+      "tint": "#1A2120"
+    },
+    "program": {
+      "label": {
+        "sl": "Program",
+        "en": "Program"
+      },
+      "accent": "#9DB4F0",
+      "tint": "#181C26"
+    },
+    "fun": {
+      "label": {
+        "sl": "Zabavna aplikacija",
+        "en": "Fun app"
+      },
+      "accent": "#D9C65A",
+      "tint": "#211F15"
+    }
+  },
+  "filters": [
+    {
+      "id": "all",
+      "types": null,
+      "label": {
+        "sl": "Vse",
+        "en": "All"
+      }
+    },
+    {
+      "id": "games",
+      "types": [
+        "game"
+      ],
+      "label": {
+        "sl": "Igre",
+        "en": "Games"
+      }
+    },
+    {
+      "id": "apps",
+      "types": [
+        "app",
+        "fun"
+      ],
+      "label": {
+        "sl": "Aplikacije",
+        "en": "Apps"
+      }
+    },
+    {
+      "id": "programs",
+      "types": [
+        "program"
+      ],
+      "label": {
+        "sl": "Programi",
+        "en": "Programs"
+      }
+    }
+  ],
+  "categories": [
+    {
+      "id": "programi",
+      "accent": "#5CC8C2",
+      "tint": "#1A2120",
+      "title": {
+        "sl": "Programi & Orodja",
+        "en": "Programs & Tools"
+      },
+      "desc": {
+        "sl": "Uporabna orodja za vsak dan in za delo.",
+        "en": "Useful tools for everyday life and work."
+      }
+    },
+    {
+      "id": "igre",
+      "accent": "#E58FB5",
+      "tint": "#221A1E",
+      "title": {
+        "sl": "Igre",
+        "en": "Games"
+      },
+      "desc": {
+        "sl": "Spletne in mobilne igre, ki jih igrate kar v brskalniku.",
+        "en": "Web and mobile games you play right in your browser."
+      }
+    },
+    {
+      "id": "zabava",
+      "accent": "#D9C65A",
+      "tint": "#211F15",
+      "title": {
+        "sl": "Zabavne aplikacije",
+        "en": "Fun apps"
+      },
+      "desc": {
+        "sl": "Sproščene in malo nore ideje za dober nasmeh.",
+        "en": "Relaxed, slightly crazy ideas to make you smile."
+      }
+    }
+  ],
+  "hero": [
+    {
+      "project": "casino-tycoon",
+      "device": "browser"
+    },
+    {
+      "project": "cutreceipt",
+      "device": "phone"
+    },
+    {
+      "project": "ratescape",
+      "device": "tablet"
+    }
+  ],
+  "projects": [
+    {
+      "id": "casino-tycoon",
+      "name": "Casino Tycoon",
+      "initials": "CT",
+      "category": "igre",
+      "type": "game",
+      "status": "live",
+      "version": "5.4.1",
+      "featured": true,
+      "path": "https://raxdev-apps.github.io/casino-tycoon/",
+      "added": "2026-11-01",
+      "desc": {
+        "sl": "Zgradite in upravljajte svoj kazino resort v Las Vegasu.",
+        "en": "Build and run your own casino resort in Las Vegas."
+      },
+      "long": {
+        "sl": "Zgradite in upravljajte svoj kazino resort v Las Vegasu. Igrate v brskalniku, na telefonu ali računalniku.",
+        "en": "Build and run your own casino resort in Las Vegas. Play in your browser, on your phone or on your computer."
+      },
+      "beta": true,
+      "screens": {
+        "desktop": "assets/screens/casino-tycoon.webp",
+        "mobile": "assets/screens/casino-tycoon-m.webp"
+      }
+    },
+    {
+      "id": "life-simulator",
+      "name": "Life Simulator",
+      "initials": "LS",
+      "category": "igre",
+      "type": "game",
+      "status": "soon",
+      "path": "/life-simulator/",
+      "added": "2026-11-01",
+      "desc": {
+        "sl": "Življenje od konca osnovne šole naprej: razporedite čas, energijo in denar ter se sami odločite, kam vas pelje pot.",
+        "en": "Life from the end of primary school onwards: spend your time, energy and money and decide for yourself where the road leads."
+      },
+      "screens": {
+        "desktop": "assets/screens/life-simulator.webp",
+        "mobile": "assets/screens/life-simulator-m.webp"
+      }
+    },
+    {
+      "id": "rakagame",
+      "name": "RAKAGAME",
+      "initials": "RG",
+      "category": "igre",
+      "type": "game",
+      "status": "soon",
+      "path": "/rakagame/",
+      "added": "2026-11-01",
+      "desc": {
+        "sl": "Štiri igre v enem: biljard, golf, pikado in šah. Sami, proti računalniku ali do štirje igralci.",
+        "en": "Four games in one: pool, golf, darts and chess. Solo, against the computer or up to four players."
+      },
+      "screens": {
+        "desktop": "assets/screens/rakagame.webp",
+        "mobile": "assets/screens/rakagame-m.webp"
+      }
+    },
+    {
+      "id": "ratescape",
+      "name": "Ratescape",
+      "initials": "RS",
+      "category": "igre",
+      "type": "game",
+      "status": "live",
+      "path": "/ratescape/",
+      "added": "2026-11-01",
+      "desc": {
+        "sl": "Finančna družabna igra za telefon in računalnik.",
+        "en": "A financial board game for phone and desktop."
+      },
+      "screens": {
+        "desktop": "assets/screens/ratescape.webp",
+        "mobile": "assets/screens/ratescape-m.webp"
+      },
+      "page": {
+        "keyart": {
+          "sl": "assets/products/ratescape/keyart-sl.webp",
+          "en": "assets/products/ratescape/keyart-en.webp"
+        },
+        "tagline": {
+          "sl": "Igra o denarju, ki se je v šoli ne naučiš.",
+          "en": "The money game they don't teach you at school."
+        },
+        "about": {
+          "sl": [
+            "Ratescape je finančna družabna igra za telefon in računalnik. Začnete v podganji dirki s plačo, stroški in nekaj dolga. Kupujete sredstva, ki vam vsak mesec prinašajo denar, in se izogibate obveznostim, ki ga jemljejo.",
+            "Ko pasivni dohodek preseže stroške, pobegnete na hitri pas in dirkate do svojih sanj. Po vsaki potezi vidite, kam teče vaš denar, zato se med igro mimogrede naučite osnov finančne pismenosti."
+          ],
+          "en": [
+            "Ratescape is a financial board game for phone and desktop. You start in the rat race with a salary, expenses and some debt. You buy assets that bring in money every month and avoid liabilities that take it away.",
+            "Once your passive income beats your expenses, you escape to the fast track and race towards your dream. After every move you see where your money goes, so you pick up the basics of financial literacy as you play."
+          ]
+        },
+        "features": [
+          {
+            "icon": "users",
+            "t": {
+              "sl": "Sami ali v družbi",
+              "en": "Solo or with friends"
+            },
+            "d": {
+              "sl": "Igrajte sami, proti računalniku ali z 2–4 igralci na eni napravi. Igra na spletu je v pripravi.",
+              "en": "Play solo, against the computer or with 2–4 players on one device. Online play is in the works."
+            }
+          },
+          {
+            "icon": "flow",
+            "t": {
+              "sl": "Vidite, kam teče denar",
+              "en": "See where the money goes"
+            },
+            "d": {
+              "sl": "Plača, sredstva, stroški in dolg so pregledno prikazani po vsaki potezi.",
+              "en": "Salary, assets, expenses and debt are shown clearly after every move."
+            }
+          },
+          {
+            "icon": "deal",
+            "t": {
+              "sl": "Odločitve s kratko lekcijo",
+              "en": "Decisions with a short lesson"
+            },
+            "d": {
+              "sl": "Majhni in veliki posli, trg, šoki in dobitki. Ob vsaki odločitvi kratka denarna lekcija.",
+              "en": "Small and big deals, the market, shocks and windfalls, each with a short money lesson."
+            }
+          },
+          {
+            "icon": "job",
+            "t": {
+              "sl": "Šest poklicev, različne sanje",
+              "en": "Six jobs, different dreams"
+            },
+            "d": {
+              "sl": "Od hišnika do zdravnika, vsak z drugačno plačo in dolgovi. Izberete sanje, ki jih lovite.",
+              "en": "From janitor to doctor, each with its own salary and debts. You choose the dream you chase."
+            }
+          },
+          {
+            "icon": "eye",
+            "t": {
+              "sl": "Trije pogledi, štiri plošče",
+              "en": "Three views, four boards"
+            },
+            "d": {
+              "sl": "Ravno, 3D miza ali pogled miške. Plošče Marmor in smaragd, Turkizna miza, Neon arkada in Pastelni bonbon.",
+              "en": "Flat, 3D table or rat view. Boards: Marble & Emerald, Turquoise Table, Neon Arcade and Pastel Candy."
+            }
+          },
+          {
+            "icon": "globe",
+            "t": {
+              "sl": "Štirje jeziki",
+              "en": "Four languages"
+            },
+            "d": {
+              "sl": "Slovenščina, angleščina, nemščina in hrvaščina.",
+              "en": "Slovenian, English, German and Croatian."
+            }
+          }
+        ],
+        "facts": [
+          {
+            "k": {
+              "sl": "Vrsta",
+              "en": "Type"
+            },
+            "v": {
+              "sl": "Finančna družabna igra",
+              "en": "Financial board game"
+            }
+          },
+          {
+            "k": {
+              "sl": "Igralci",
+              "en": "Players"
+            },
+            "v": {
+              "sl": "1–4",
+              "en": "1–4"
+            }
+          },
+          {
+            "k": {
+              "sl": "Naprave",
+              "en": "Devices"
+            },
+            "v": {
+              "sl": "Telefon, tablica, računalnik",
+              "en": "Phone, tablet, desktop"
+            }
+          },
+          {
+            "k": {
+              "sl": "Jeziki",
+              "en": "Languages"
+            },
+            "v": {
+              "sl": "SL · EN · DE · HR",
+              "en": "SL · EN · DE · HR"
+            }
+          }
+        ],
+        "gallery": [
+          {
+            "src": "assets/products/ratescape/g1.webp",
+            "device": "desktop",
+            "cap": {
+              "sl": "Igralna plošča in pregled financ igralca",
+              "en": "Game board and the player's finances"
+            }
+          },
+          {
+            "src": "assets/products/ratescape/g2.webp",
+            "device": "desktop",
+            "cap": {
+              "sl": "Odločitev: majhen ali velik posel, z denarno lekcijo",
+              "en": "Decision: small or big deal, with a money lesson"
+            }
+          },
+          {
+            "src": "assets/products/ratescape/setup.webp",
+            "device": "desktop",
+            "cap": {
+              "sl": "Začetek: način igre, igralci in hitrost",
+              "en": "Start: game mode, players and speed"
+            }
+          },
+          {
+            "src": "assets/products/ratescape/g1-m.webp",
+            "device": "mobile",
+            "cap": {
+              "sl": "Igra na telefonu",
+              "en": "Playing on a phone"
+            }
+          },
+          {
+            "src": "assets/products/ratescape/g2-m.webp",
+            "device": "mobile",
+            "cap": {
+              "sl": "Odločitev o poslu na telefonu",
+              "en": "A deal decision on a phone"
+            }
+          },
+          {
+            "src": "assets/products/ratescape/setup-m.webp",
+            "device": "mobile",
+            "cap": {
+              "sl": "Začetni zaslon na telefonu",
+              "en": "Start screen on a phone"
+            }
+          }
+        ]
+      },
+      "accent": "#3DCB8F",
+      "tint": "#12241B",
+      "cover": {
+        "sl": "assets/products/ratescape/keyart-sl.webp",
+        "en": "assets/products/ratescape/keyart-en.webp"
+      },
+      "version": "2.0.0"
+    },
+    {
+      "id": "recovr",
+      "name": "Recovr",
+      "initials": "RC",
+      "category": "programi",
+      "type": "program",
+      "status": "soon",
+      "path": "/recovr/",
+      "added": "2026-11-01",
+      "desc": {
+        "sl": "Regeneracija po treningu: obroki po meri, protokol počitka in asistentka Maria.",
+        "en": "Post-workout recovery: custom meals, a rest protocol and the assistant Maria."
+      },
+      "screens": {
+        "desktop": "assets/screens/recovr.webp",
+        "mobile": "assets/screens/recovr-m.webp"
+      }
+    },
+    {
+      "id": "cleanscan-studio",
+      "name": "CleanScan",
+      "initials": "CS",
+      "category": "programi",
+      "type": "app",
+      "status": "live",
+      "path": "https://raxdev-apps.github.io/CleanScan/",
+      "added": "2026-11-01",
+      "desc": {
+        "sl": "Skenirajte sestavine s kamero: takoj vidite, ali je izdelek OK za vas.",
+        "en": "Scan ingredients with your camera and instantly see whether a product is OK for you."
+      },
+      "screens": {
+        "desktop": "assets/products/cleanscan-studio/keyart-sl.webp",
+        "mobile": "assets/screens/cleanscan-studio-m.webp"
+      },
+      "version": "4.0.0",
+      "accent": "#19A585",
+      "tint": "#0B241E",
+      "cover": {
+        "sl": "assets/products/cleanscan-studio/keyart-sl.webp",
+        "en": "assets/products/cleanscan-studio/keyart-en.webp"
+      },
+      "page": {
+        "keyart": {
+          "sl": "assets/products/cleanscan-studio/keyart-sl.webp",
+          "en": "assets/products/cleanscan-studio/keyart-en.webp"
+        },
+        "tagline": {
+          "sl": "Zeleno je OK, rdeče ni. V sekundi.",
+          "en": "Green is OK, red is not. In a second."
+        },
+        "about": {
+          "sl": [
+            "CleanScan s kamero telefona prebere seznam sestavin na embalaži in ga primerja z vašimi filtri. Rezultat je takoj jasen: zeleno pomeni OK, rdeče ni OK, rumeno opozori na možne sledi. Najdene sestavine so označene neposredno na fotografiji.",
+            "Vse teče v vašem brskalniku: brez strežnika, brez prijave in brez oglasov. Slike ostanejo samo v telefonu. Branje s kamero ni vedno popolno (odsevi, ukrivljena embalaža, drobni tisk), zato pri alergijah sestavine vedno preverite tudi sami."
+          ],
+          "en": [
+            "CleanScan uses your phone camera to read the ingredient list on the packaging and checks it against your filters. The result is clear at once: green means OK, red means not OK, yellow warns about possible traces. Matches are highlighted right on the photo.",
+            "Everything runs in your browser: no server, no sign-in and no ads. Photos stay on your phone. Camera reading is not always perfect (glare, curved packaging, tiny print), so if you have allergies, always double-check the ingredients yourself."
+          ]
+        },
+        "features": [
+          {
+            "icon": "eye",
+            "t": {
+              "sl": "Zeleno, rdeče, rumeno",
+              "en": "Green, red, yellow"
+            },
+            "d": {
+              "sl": "Takoj vidite OK, NI OK ali možne sledi, z okvirji zadetkov na sliki embalaže.",
+              "en": "See OK, NOT OK or possible traces at once, with matches boxed on the packaging photo."
+            }
+          },
+          {
+            "icon": "flow",
+            "t": {
+              "sl": "19 filtrov hkrati",
+              "en": "19 filters at once"
+            },
+            "d": {
+              "sl": "Vseh 14 alergenov EU ter sladkor, sladila, bela moka, alkohol in E-aditivi. Brezplačno.",
+              "en": "All 14 EU allergens plus sugar, sweeteners, white flour, alcohol and E-numbers. Free."
+            }
+          },
+          {
+            "icon": "users",
+            "t": {
+              "sl": "Hitri profili",
+              "en": "Quick profiles"
+            },
+            "d": {
+              "sl": "Celiakija, Brez laktoze, Brez oreškov, Zdravo ali Vseh 14 z enim dotikom.",
+              "en": "Coeliac, Lactose-free, Nut-free, Healthy or All 14 with one tap."
+            }
+          },
+          {
+            "icon": "deal",
+            "t": {
+              "sl": "Zadnje analize",
+              "en": "Recent scans"
+            },
+            "d": {
+              "sl": "Vsak sken se shrani s sličico. Pripnite, izbrišite ali preverite znova s trenutnimi filtri.",
+              "en": "Every scan is saved with a thumbnail. Pin it, delete it or re-check it with your current filters."
+            }
+          },
+          {
+            "icon": "job",
+            "t": {
+              "sl": "Zasebno in brez oglasov",
+              "en": "Private and ad-free"
+            },
+            "d": {
+              "sl": "Branje besedila poteka v telefonu, slike se nikamor ne pošiljajo, prijava ni potrebna.",
+              "en": "Text reading happens on your phone, photos are never uploaded and no sign-in is needed."
+            }
+          },
+          {
+            "icon": "globe",
+            "t": {
+              "sl": "Sedem jezikov",
+              "en": "Seven languages"
+            },
+            "d": {
+              "sl": "Vmesnik in branje embalaže v angleščini, slovenščini, hrvaščini, nemščini, francoščini, španščini in italijanščini.",
+              "en": "Interface and packaging reading in English, Slovenian, Croatian, German, French, Spanish and Italian."
+            }
+          }
+        ],
+        "facts": [
+          {
+            "k": {
+              "sl": "Naprave",
+              "en": "Devices"
+            },
+            "v": {
+              "sl": "Telefon (brskalnik, namestljivo)",
+              "en": "Phone (browser, installable)"
+            }
+          },
+          {
+            "k": {
+              "sl": "Filtri",
+              "en": "Filters"
+            },
+            "v": {
+              "sl": "19 · 14 alergenov EU + 5",
+              "en": "19 · 14 EU allergens + 5"
+            }
+          },
+          {
+            "k": {
+              "sl": "Jeziki",
+              "en": "Languages"
+            },
+            "v": {
+              "sl": "EN · SL · HR · DE · FR · ES · IT",
+              "en": "EN · SL · HR · DE · FR · ES · IT"
+            }
+          },
+          {
+            "k": {
+              "sl": "Cena",
+              "en": "Price"
+            },
+            "v": {
+              "sl": "Brezplačno, brez oglasov",
+              "en": "Free, no ads"
+            }
+          }
+        ],
+        "gallery": [
+          {
+            "src": {
+              "sl": "assets/products/cleanscan-studio/d1-sl.webp",
+              "en": "assets/products/cleanscan-studio/d1-en.webp"
+            },
+            "device": "mobile",
+            "cap": {
+              "sl": "Domov: skeniranje in izbrani filtri",
+              "en": "Home: scanning and your filters"
+            }
+          },
+          {
+            "src": {
+              "sl": "assets/products/cleanscan-studio/d2-sl.webp",
+              "en": "assets/products/cleanscan-studio/d2-en.webp"
+            },
+            "device": "mobile",
+            "cap": {
+              "sl": "Rezultat z zadetki, označenimi na embalaži",
+              "en": "Result with matches marked on the packaging"
+            }
+          },
+          {
+            "src": {
+              "sl": "assets/products/cleanscan-studio/d3-sl.webp",
+              "en": "assets/products/cleanscan-studio/d3-en.webp"
+            },
+            "device": "mobile",
+            "cap": {
+              "sl": "Zadnje analize: OK, NI OK, POZOR",
+              "en": "Recent scans: OK, NOT OK, CAUTION"
+            }
+          },
+          {
+            "src": {
+              "sl": "assets/products/cleanscan-studio/l1-sl.webp",
+              "en": "assets/products/cleanscan-studio/l1-en.webp"
+            },
+            "device": "mobile",
+            "cap": {
+              "sl": "Svetla tema: domov",
+              "en": "Light theme: home"
+            }
+          },
+          {
+            "src": {
+              "sl": "assets/products/cleanscan-studio/l2-sl.webp",
+              "en": "assets/products/cleanscan-studio/l2-en.webp"
+            },
+            "device": "mobile",
+            "cap": {
+              "sl": "Svetla tema: rezultat",
+              "en": "Light theme: result"
+            }
+          },
+          {
+            "src": {
+              "sl": "assets/products/cleanscan-studio/l3-sl.webp",
+              "en": "assets/products/cleanscan-studio/l3-en.webp"
+            },
+            "device": "mobile",
+            "cap": {
+              "sl": "Svetla tema: zadnje analize",
+              "en": "Light theme: recent scans"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "cutreceipt",
+      "name": "CutReceipt",
+      "initials": "CR",
+      "category": "programi",
+      "type": "app",
+      "status": "live",
+      "version": "2.0.0",
+      "path": "/cutreceipt/",
+      "added": "2026-12-08",
+      "desc": {
+        "sl": "Razrežite račun iz restavracije ali trgovine: vsak dobi svoj odrezek s QR kodo za plačilo.",
+        "en": "Split a restaurant or shop bill: everyone gets their own slip with a payment QR code."
+      },
+      "screens": {
+        "desktop": "assets/products/cutreceipt/keyart-sl.webp",
+        "mobile": "assets/screens/cutreceipt-m.webp"
+      },
+      "accent": "#FF5A36",
+      "tint": "#2A130D",
+      "cover": {
+        "sl": "assets/products/cutreceipt/keyart-sl.webp",
+        "en": "assets/products/cutreceipt/keyart-en.webp"
+      },
+      "page": {
+        "keyart": {
+          "sl": "assets/products/cutreceipt/keyart-sl.webp",
+          "en": "assets/products/cutreceipt/keyart-en.webp"
+        },
+        "tagline": {
+          "sl": "Kdo plača kaj? Razrežimo račun.",
+          "en": "Who pays what? Let’s slice the bill."
+        },
+        "about": {
+          "sl": [
+            "CutReceipt (prej Razreži.si) je pomočnik za deljenje računov v restavracijah, lokalih in trgovinah. Račun slikate, tapnete, kdo je jedel kaj, in vsak dobi svoj odrezek z zneskom in QR kodo za plačilo.",
+            "Račun se prebere kar v telefonu, slika ne zapusti naprave in prijava ni potrebna. Znesek na dva ali več ljudi se razdeli na cent natančno, napitnina pa sorazmerno. Aplikacija je v sedmih jezikih in deluje tudi brez povezave, ko jo enkrat odprete."
+          ],
+          "en": [
+            "CutReceipt (formerly Razreži.si) helps you split bills at restaurants, bars and shops. Snap the receipt, tap who had what, and everyone gets their own slip with the amount and a payment QR code.",
+            "The receipt is read right on your phone, the photo never leaves the device and there is no sign-up. Amounts shared by two or more people are split to the cent and the tip in proportion. The app comes in seven languages and keeps working offline once you have opened it."
+          ]
+        },
+        "features": [
+          {
+            "icon": "eye",
+            "t": {
+              "sl": "Branje v telefonu",
+              "en": "Read on your phone"
+            },
+            "d": {
+              "sl": "Slikajte ali naložite račun, telefon sam prepozna postavke in cene. Napake hitro popravite ročno.",
+              "en": "Snap or upload a receipt and your phone picks out the items and prices. Fix any mistakes quickly by hand."
+            }
+          },
+          {
+            "icon": "users",
+            "t": {
+              "sl": "Družba z zvezdico",
+              "en": "Your group, starred"
+            },
+            "d": {
+              "sl": "Dodajte vse, ki delite račun. Stalne prijatelje označite z zvezdico in jih naslednjič dodate z enim dotikom.",
+              "en": "Add everyone sharing the bill. Star your regulars and add them next time with one tap."
+            }
+          },
+          {
+            "icon": "deal",
+            "t": {
+              "sl": "Kdo je jedel kaj?",
+              "en": "Who had what?"
+            },
+            "d": {
+              "sl": "Pogovorno vodenje po postavkah. Izberete dva in znesek se razdeli na pol; pri več kosih vsak kos dodelite drugi osebi.",
+              "en": "A conversational walk through the items. Pick two people and it splits in half; with several pieces, each can go to someone else."
+            }
+          },
+          {
+            "icon": "flow",
+            "t": {
+              "sl": "Napitnina brez računanja",
+              "en": "Tip without maths"
+            },
+            "d": {
+              "sl": "0, 5, 10 ali 15 % ali poljuben znesek, razdeljen sorazmerno z zneskom vsakega.",
+              "en": "0, 5, 10 or 15 % or a custom amount, shared in proportion to what each person owes."
+            }
+          },
+          {
+            "icon": "job",
+            "t": {
+              "sl": "Odrezek s QR kodo",
+              "en": "Slip with a QR code"
+            },
+            "d": {
+              "sl": "Vsak dobi odrezek z zneskom in QR kodo SEPA za nakazilo. Shranite ga kot sliko ali delite.",
+              "en": "Everyone gets a slip with the amount and a SEPA QR code for the transfer. Save it as an image or share it."
+            }
+          },
+          {
+            "icon": "globe",
+            "t": {
+              "sl": "7 jezikov",
+              "en": "7 languages"
+            },
+            "d": {
+              "sl": "Slovenščina, angleščina, hrvaščina, nemščina, italijanščina, španščina in francoščina. Svetla in temna tema.",
+              "en": "Slovenian, English, Croatian, German, Italian, Spanish and French. Light and dark theme."
+            }
+          }
+        ],
+        "facts": [
+          {
+            "k": {
+              "sl": "Naprave",
+              "en": "Devices"
+            },
+            "v": {
+              "sl": "Telefon in računalnik (brskalnik), deluje brez povezave",
+              "en": "Phone and computer (browser), works offline"
+            }
+          },
+          {
+            "k": {
+              "sl": "Jeziki",
+              "en": "Languages"
+            },
+            "v": {
+              "sl": "7 jezikov",
+              "en": "7 languages"
+            }
+          },
+          {
+            "k": {
+              "sl": "Zasebnost",
+              "en": "Privacy"
+            },
+            "v": {
+              "sl": "Brez prijave, slika ostane v telefonu",
+              "en": "No sign-up, the photo stays on your phone"
+            }
+          },
+          {
+            "k": {
+              "sl": "Različica",
+              "en": "Version"
+            },
+            "v": {
+              "sl": "2.0",
+              "en": "2.0"
+            }
+          }
+        ],
+        "gallery": [
+          {
+            "src": {
+              "sl": "assets/products/cutreceipt/g1-sl.webp",
+              "en": "assets/products/cutreceipt/g1-en.webp"
+            },
+            "device": "mobile",
+            "cap": {
+              "sl": "Začetni zaslon",
+              "en": "Home screen"
+            }
+          },
+          {
+            "src": {
+              "sl": "assets/products/cutreceipt/g2-sl.webp",
+              "en": "assets/products/cutreceipt/g2-en.webp"
+            },
+            "device": "mobile",
+            "cap": {
+              "sl": "Družba: kdo je bil zraven",
+              "en": "Group: who was there"
+            }
+          },
+          {
+            "src": {
+              "sl": "assets/products/cutreceipt/g3-sl.webp",
+              "en": "assets/products/cutreceipt/g3-en.webp"
+            },
+            "device": "mobile",
+            "cap": {
+              "sl": "Delitev: kdo je jedel kaj",
+              "en": "Splitting: who had what"
+            }
+          },
+          {
+            "src": {
+              "sl": "assets/products/cutreceipt/g4-sl.webp",
+              "en": "assets/products/cutreceipt/g4-en.webp"
+            },
+            "device": "mobile",
+            "cap": {
+              "sl": "Odrezek z zneskom za plačilo",
+              "en": "Slip with the amount to pay"
+            }
+          },
+          {
+            "src": {
+              "sl": "assets/products/cutreceipt/g5-sl.webp",
+              "en": "assets/products/cutreceipt/g5-en.webp"
+            },
+            "device": "mobile",
+            "cap": {
+              "sl": "Delitev v temni temi",
+              "en": "Splitting in dark theme"
+            }
+          },
+          {
+            "src": {
+              "sl": "assets/products/cutreceipt/g6-sl.webp",
+              "en": "assets/products/cutreceipt/g6-en.webp"
+            },
+            "device": "mobile",
+            "cap": {
+              "sl": "Odrezek v temni temi",
+              "en": "Slip in dark theme"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "breath",
+      "name": "Breath",
+      "initials": "BR",
+      "category": "programi",
+      "type": "app",
+      "status": "soon",
+      "path": "/breath/",
+      "added": "2026-12-08",
+      "desc": {
+        "sl": "Dihalne vaje in štetje časa brez cigaret, z nivoji za vaša pljuča.",
+        "en": "Breathing exercises and a smoke-free timer, with levels for your lungs."
+      },
+      "screens": {
+        "desktop": "assets/screens/breath.webp",
+        "mobile": "assets/screens/breath-m.webp"
+      }
+    },
+    {
+      "id": "looloot",
+      "name": "LooLoot",
+      "initials": "LL",
+      "category": "zabava",
+      "type": "fun",
+      "status": "soon",
+      "path": "/looloot/",
+      "added": "2026-11-01",
+      "desc": {
+        "sl": "Šaljiva aplikacija, ki izračuna, koliko zaslužite na stranišču med delovnim časom.",
+        "en": "A humorous app that works out how much you earn on the toilet during paid working hours."
+      },
+      "screens": {
+        "desktop": "assets/screens/looloot.webp",
+        "mobile": "assets/screens/looloot-m.webp"
+      }
+    }
+  ],
+  "banner": {
+    "edgeSpeed": 720
+  }
+}

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Ratescape key art</title>
+<style>
+@font-face{font-family:Fredoka;font-weight:700;src:url(/rs/node_modules/@fontsource/fredoka/files/fredoka-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:Fredoka;font-weight:600;src:url(/rs/node_modules/@fontsource/fredoka/files/fredoka-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Archivo;font-weight:600;src:url(/rs/node_modules/@fontsource/archivo/files/archivo-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Archivo;font-weight:600;src:url(/rs/node_modules/@fontsource/archivo/files/archivo-latin-ext-600-normal.woff2) format('woff2');unicode-range:U+0100-024F}
+html,body{margin:0;background:#000}canvas{display:block}
+</style>
+<script type="importmap">{"imports":{"three":"/alp/node_modules/three/build/three.module.js","three/addons/":"/alp/node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<script type="module">
+import * as THREE from 'three';
+import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
+
+const Q = new URLSearchParams(location.search);
+const LANG = Q.get('lang') || 'sl';
+const W = +(Q.get('w') || 2400), H = +(Q.get('h') || 1500);
+const TXT = {
+  sl: { slogan: 'Pobegni iz podganje dirke.', kind: 'FINANČNA DRUŽABNA IGRA', meta: ['1–4 IGRALCI', '10+', 'TELEFON · RAČUNALNIK'], side: 'Igra o denarju, ki se je v šoli ne naučiš.' },
+  en: { slogan: 'Break free from the race.', kind: 'A FINANCIAL BOARD GAME', meta: ['1–4 PLAYERS', '10+', 'PHONE · DESKTOP'], side: 'The money game they never taught you at school.' }
+}[LANG];
+
+const RAT = (c) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><path d="M31 31c6 1 8-3 6-7" fill="none" stroke="${c}" stroke-width="2.6" stroke-linecap="round"/><circle cx="11" cy="11" r="7" fill="${c}" stroke="#fff" stroke-width="1.6"/><circle cx="29" cy="11" r="7" fill="${c}" stroke="#fff" stroke-width="1.6"/><circle cx="11" cy="11" r="3.4" fill="#ffc4ca"/><circle cx="29" cy="11" r="3.4" fill="#ffc4ca"/><ellipse cx="20" cy="23" rx="13" ry="12" fill="${c}" stroke="#fff" stroke-width="2"/><ellipse cx="16" cy="19" rx="5" ry="3" fill="#fff" opacity=".18"/><circle cx="15.5" cy="21.5" r="2.4" fill="#fff"/><circle cx="24.5" cy="21.5" r="2.4" fill="#fff"/><circle cx="16" cy="22" r="1.2" fill="#1b1916"/><circle cx="25" cy="22" r="1.2" fill="#1b1916"/><circle cx="20" cy="27.5" r="2.1" fill="#1b1916"/></svg>`;
+const loadImg = (src) => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = src; });
+const svgImg = (svg) => loadImg('data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg));
+
+await document.fonts.load('700 100px Fredoka'); await document.fonts.load('600 40px Fredoka'); await document.fonts.load('600 40px Archivo');
+const [board, phone, ratG, ratR, ratB] = await Promise.all([loadImg('board.png'), loadImg('phone.png'), svgImg(RAT('#16a066')), svgImg(RAT('#d93d27')), svgImg(RAT('#2f6fe0'))]);
+
+/* ---------- 2D: naslovnica škatle ---------- */
+function rr(x, ctx, a, b, w, h, r) { ctx.beginPath(); ctx.roundRect(a, b, w, h, r); }
+function wordmark(ctx, x, y, size, align = 'center') {
+  ctx.font = `700 ${size}px Fredoka`; ctx.textBaseline = 'alphabetic';
+  const wR = ctx.measureText('RAT').width, wE = ctx.measureText('ESCAPE').width, tot = wR + wE;
+  let sx = align === 'center' ? x - tot / 2 : x;
+  ctx.lineJoin = 'round';
+  for (const [t, c, dx] of [['RAT', '#3dcb8f', 0], ['ESCAPE', '#ff9a3d', wR]]) {
+    ctx.save(); ctx.shadowColor = 'rgba(0,0,0,.45)'; ctx.shadowBlur = size * .12; ctx.shadowOffsetY = size * .06;
+    ctx.lineWidth = size * .16; ctx.strokeStyle = '#0b2a1d'; ctx.strokeText(t, sx + dx, y); ctx.restore();
+    ctx.lineWidth = size * .07; ctx.strokeStyle = '#fff'; ctx.strokeText(t, sx + dx, y);
+    const g = ctx.createLinearGradient(0, y - size * .8, 0, y);
+    g.addColorStop(0, c === '#3dcb8f' ? '#7ef0b9' : '#ffc27a'); g.addColorStop(1, c);
+    ctx.fillStyle = g; ctx.fillText(t, sx + dx, y);
+  }
+}
+function coverCanvas() {
+  const c = document.createElement('canvas'); c.width = 2048; c.height = 1400; const x = c.getContext('2d');
+  // ozadje: globoka zelena z žarki
+  const bg = x.createRadialGradient(1300, 520, 80, 1100, 700, 1500);
+  bg.addColorStop(0, '#2bd38f'); bg.addColorStop(.35, '#138a5b'); bg.addColorStop(1, '#062619');
+  x.fillStyle = bg; x.fillRect(0, 0, 2048, 1400);
+  x.save(); x.translate(1300, 560); x.globalAlpha = .09;
+  for (let i = 0; i < 24; i++) { x.rotate(Math.PI / 12); x.fillStyle = '#fff'; x.beginPath(); x.moveTo(0, 0); x.lineTo(2400, -110); x.lineTo(2400, 110); x.fill(); }
+  x.restore();
+  // plošča v ozadju
+  x.save(); x.globalAlpha = .95; x.shadowColor = 'rgba(0,0,0,.55)'; x.shadowBlur = 60; x.shadowOffsetY = 30;
+  x.drawImage(board, 1150, 110, 1040, 1040); x.restore();
+  // »pot« denarja: kovanci
+  for (let i = 0; i < 16; i++) {
+    const cx = 900 + Math.random() * 1100, cy = 120 + Math.random() * 360, r = 18 + Math.random() * 22;
+    const g = x.createRadialGradient(cx - r * .3, cy - r * .3, 2, cx, cy, r); g.addColorStop(0, '#fff2b0'); g.addColorStop(.5, '#f1ba3c'); g.addColorStop(1, '#8a5a00');
+    x.fillStyle = g; x.beginPath(); x.ellipse(cx, cy, r, r * .82, Math.random(), 0, 7); x.fill();
+    x.fillStyle = 'rgba(120,70,0,.7)'; x.font = `700 ${r}px Fredoka`; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('$', cx, cy + 1);
+  }
+  // mascota
+  x.save(); x.shadowColor = 'rgba(0,0,0,.5)'; x.shadowBlur = 50; x.shadowOffsetY = 24;
+  x.drawImage(ratG, 1500, 760, 600, 600); x.restore();
+  x.save(); x.translate(1360, 1170); x.rotate(-.2); x.drawImage(ratR, -110, -110, 220, 220); x.restore();
+  x.save(); x.translate(1180, 980); x.rotate(.25); x.drawImage(ratB, -80, -80, 160, 160); x.restore();
+  // levi pas z besedilom
+  const lg = x.createLinearGradient(0, 0, 1150, 0); lg.addColorStop(0, 'rgba(4,24,16,.92)'); lg.addColorStop(.75, 'rgba(4,24,16,.55)'); lg.addColorStop(1, 'rgba(4,24,16,0)');
+  x.fillStyle = lg; x.fillRect(0, 0, 1300, 1400);
+  x.textAlign = 'left';
+  x.fillStyle = '#f1ba3c'; x.font = '600 40px Archivo'; x.letterSpacing = '8px'; x.fillText(TXT.kind, 110, 250); x.letterSpacing = '0px';
+  wordmark(x, 100, 470, 238, 'left');
+  x.fillStyle = '#ffffff'; x.font = '600 74px Fredoka'; x.shadowColor = 'rgba(0,0,0,.4)'; x.shadowBlur = 12; x.fillText(TXT.slogan, 110, 620); x.shadowBlur = 0;
+  // značke
+  let bx = 110;
+  x.font = '600 34px Archivo';
+  for (const m of TXT.meta) {
+    const w = x.measureText(m).width + 56; rr(0, x, bx, 1180, w, 76, 38); x.fillStyle = 'rgba(255,255,255,.12)'; x.fill();
+    x.strokeStyle = 'rgba(241,186,60,.8)'; x.lineWidth = 3; x.stroke(); x.fillStyle = '#fff'; x.fillText(m, bx + 28, 1230); bx += w + 18;
+  }
+  x.fillStyle = 'rgba(255,255,255,.7)'; x.font = '600 32px Archivo'; x.letterSpacing = '10px'; x.fillText('RAXDEV', 110, 1330); x.letterSpacing = '0px';
+  // zlati rob
+  x.strokeStyle = '#f1ba3c'; x.lineWidth = 14; rr(0, x, 40, 40, 1968, 1320, 36); x.stroke();
+  x.strokeStyle = 'rgba(255,230,160,.5)'; x.lineWidth = 3; rr(0, x, 64, 64, 1920, 1272, 26); x.stroke();
+  return c;
+}
+function sideCanvas(text, long) {
+  const c = document.createElement('canvas'); c.width = long ? 2048 : 512; c.height = long ? 256 : 256; const x = c.getContext('2d');
+  const g = x.createLinearGradient(0, 0, 0, c.height); g.addColorStop(0, '#0f6a45'); g.addColorStop(1, '#073a26');
+  x.fillStyle = g; x.fillRect(0, 0, c.width, c.height);
+  x.fillStyle = '#f1ba3c'; x.fillRect(0, 0, c.width, 10); x.fillRect(0, c.height - 10, c.width, 10);
+  if (long) {
+    x.drawImage(ratG, 40, 48, 160, 160); wordmark(x, 230, 170, 120, 'left');
+    x.fillStyle = 'rgba(255,255,255,.85)'; x.font = '600 46px Archivo'; x.textAlign = 'right'; x.fillText(text, c.width - 60, 150);
+  }
+  return c;
+}
+function tokenTop(img) {
+  const c = document.createElement('canvas'); c.width = c.height = 256; const x = c.getContext('2d');
+  x.fillStyle = '#fbf7ee'; x.fillRect(0, 0, 256, 256); x.drawImage(img, 28, 28, 200, 200); return c;
+}
+function dieFace(n) {
+  const c = document.createElement('canvas'); c.width = c.height = 256; const x = c.getContext('2d');
+  x.fillStyle = '#fbfaf6'; x.fillRect(0, 0, 256, 256);
+  const P = { 1: [[.5, .5]], 2: [[.27, .27], [.73, .73]], 3: [[.27, .27], [.5, .5], [.73, .73]], 4: [[.27, .27], [.73, .27], [.27, .73], [.73, .73]], 5: [[.27, .27], [.73, .27], [.5, .5], [.27, .73], [.73, .73]], 6: [[.27, .25], [.73, .25], [.27, .5], [.73, .5], [.27, .75], [.73, .75]] }[n];
+  for (const [a, b] of P) { const g = x.createRadialGradient(a * 256 - 4, b * 256 - 4, 2, a * 256, b * 256, 24); g.addColorStop(0, n === 1 ? '#ff6a4f' : '#3a3a3a'); g.addColorStop(1, n === 1 ? '#a8200c' : '#0d0d0d'); x.fillStyle = g; x.beginPath(); x.arc(a * 256, b * 256, 22, 0, 7); x.fill(); }
+  return c;
+}
+const tex = (cv, srgb = true) => { const t = new THREE.CanvasTexture(cv); if (srgb) t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t; };
+
+/* ---------- 3D prizor ---------- */
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1); renderer.setSize(W, H);
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.08;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+document.body.append(renderer.domElement);
+
+const scene = new THREE.Scene();
+// ozadje: topel gradient (studijska fotografija)
+{ const c = document.createElement('canvas'); c.width = 16; c.height = 512; const x = c.getContext('2d');
+  const g = x.createLinearGradient(0, 0, 0, 512); g.addColorStop(0, '#163a2c'); g.addColorStop(.55, '#0c2219'); g.addColorStop(1, '#07130e');
+  x.fillStyle = g; x.fillRect(0, 0, 16, 512); scene.background = tex(c); }
+
+const cam = new THREE.PerspectiveCamera(30, W / H, .1, 100);
+cam.position.set(0.5, 5.9, 13.4); cam.lookAt(0.2, 1.45, 0.4);
+
+scene.add(new THREE.HemisphereLight(0xfff4e0, 0x0a2016, .55));
+const key = new THREE.DirectionalLight(0xfff1dc, 2.6); key.position.set(-6, 10, 7); key.castShadow = true;
+key.shadow.mapSize.set(2048, 2048); key.shadow.camera.left = -9; key.shadow.camera.right = 9; key.shadow.camera.top = 9; key.shadow.camera.bottom = -9; key.shadow.radius = 6; key.shadow.bias = -0.0004;
+scene.add(key);
+const rim = new THREE.DirectionalLight(0x6dffc0, 1.3); rim.position.set(7, 4, -6); scene.add(rim);
+const warm = new THREE.PointLight(0xffb057, 25, 14); warm.position.set(4, 3, 4); scene.add(warm);
+
+// miza
+const table = new THREE.Mesh(new THREE.CircleGeometry(30, 64), new THREE.MeshStandardMaterial({ color: 0x0f2a20, roughness: .85 }));
+table.rotation.x = -Math.PI / 2; table.receiveShadow = true; scene.add(table);
+// mehak svetlobni krog na mizi
+{ const c = document.createElement('canvas'); c.width = c.height = 512; const x = c.getContext('2d');
+  const g = x.createRadialGradient(256, 256, 10, 256, 256, 256); g.addColorStop(0, 'rgba(120,255,190,.22)'); g.addColorStop(1, 'rgba(120,255,190,0)');
+  x.fillStyle = g; x.fillRect(0, 0, 512, 512);
+  const glow = new THREE.Mesh(new THREE.PlaneGeometry(16, 16), new THREE.MeshBasicMaterial({ map: tex(c), transparent: true, depthWrite: false }));
+  glow.rotation.x = -Math.PI / 2; glow.position.set(0.5, 0.005, 0); scene.add(glow); }
+
+// škatla (stoji pokonci, rahlo zasukana)
+const BW = 6.2, BH = 4.24, BD = 0.85;
+const sideLong = new THREE.MeshStandardMaterial({ map: tex(sideCanvas(TXT.side, true)), roughness: .5 });
+const sideShort = new THREE.MeshStandardMaterial({ map: tex(sideCanvas('', false)), roughness: .5 });
+const front = new THREE.MeshStandardMaterial({ map: tex(coverCanvas()), roughness: .38, metalness: .05 });
+const back = new THREE.MeshStandardMaterial({ color: 0x073a26, roughness: .6 });
+const box = new THREE.Mesh(new THREE.BoxGeometry(BW, BH, BD), [sideShort, sideShort, sideLong, sideLong, front, back]);
+box.position.set(-1.7, BH / 2, -1.6); box.rotation.y = 0.32; box.castShadow = true; box.receiveShadow = true; scene.add(box);
+
+// igralna plošča (ležeča)
+const bt = new THREE.Texture(board); bt.colorSpace = THREE.SRGBColorSpace; bt.anisotropy = 16; bt.needsUpdate = true;
+const disc = new THREE.Mesh(new THREE.CylinderGeometry(2.55, 2.55, .09, 128),
+  [new THREE.MeshStandardMaterial({ color: 0xc89a2c, metalness: .7, roughness: .3 }), new THREE.MeshStandardMaterial({ map: bt, roughness: .45, transparent: true }), new THREE.MeshStandardMaterial({ color: 0x111111 })]);
+disc.position.set(2.3, .05, 1.5); disc.rotation.y = Number(Q.get('dr') || 1.3); disc.castShadow = true; disc.receiveShadow = true; scene.add(disc);
+
+// telefon, naslonjen
+const pt = new THREE.Texture(phone); pt.colorSpace = THREE.SRGBColorSpace; pt.anisotropy = 16; pt.needsUpdate = true;
+const PW = 1.5, PH = PW * phone.height / phone.width * .92;
+const ph = new THREE.Group();
+const body = new THREE.Mesh(new RoundedBoxGeometry(PW + .12, PH + .14, .12, 6, .12), new THREE.MeshStandardMaterial({ color: 0x15171a, metalness: .6, roughness: .28 }));
+body.castShadow = true; ph.add(body);
+const scr = new THREE.Mesh(new THREE.PlaneGeometry(PW, PH), new THREE.MeshBasicMaterial({ map: pt, toneMapped: false }));
+pt.repeat.set(1, .92); pt.offset.set(0, .08);
+scr.position.z = .062; ph.add(scr);
+ph.position.set(4.9, PH / 2 * Math.cos(.22) + .02, -1.35); ph.rotation.set(-.22, -.38, 0);
+scene.add(ph);
+
+// žetoni
+[[ratG, 3.25, 2.35], [ratR, 1.1, 2.65], [ratB, 3.65, .55]].forEach(([img, x, z], i) => {
+  const top = new THREE.MeshStandardMaterial({ map: tex(tokenTop(img)), roughness: .4 });
+  const side = new THREE.MeshStandardMaterial({ color: [0x16a066, 0xd93d27, 0x2f6fe0][i], roughness: .35, metalness: .1 });
+  const t = new THREE.Mesh(new THREE.CylinderGeometry(.26, .29, .28, 48), [side, top, side]);
+  t.position.set(x, .1 + .14, z); t.rotation.y = i; t.castShadow = true; scene.add(t);
+});
+
+// kocki
+const faces = [1, 6, 2, 5, 3, 4].map((n) => new THREE.MeshStandardMaterial({ map: tex(dieFace(n)), roughness: .3 }));
+[[0.2, 3.2, .4], [1.0, 3.55, -.6]].forEach(([x, z, r]) => {
+  const d = new THREE.Mesh(new RoundedBoxGeometry(.55, .55, .55, 5, .09), faces);
+  d.position.set(x, .275, z); d.rotation.set(0, r, 0); d.castShadow = true; scene.add(d);
+});
+
+// kupčki kovancev
+const coinMat = new THREE.MeshStandardMaterial({ color: 0xf1ba3c, metalness: .85, roughness: .25 });
+[[-0.35, 2.4, 6], [-0.95, 2.05, 4], [4.9, 2.2, 7], [5.25, 1.5, 3]].forEach(([x, z, n]) => {
+  for (let i = 0; i < n; i++) {
+    const c = new THREE.Mesh(new THREE.CylinderGeometry(.25, .25, .055, 40), coinMat);
+    c.position.set(x + (Math.random() - .5) * .04, .03 + i * .058, z + (Math.random() - .5) * .04); c.castShadow = true; scene.add(c);
+  }
+});
+// razsuti kovanci
+for (let i = 0; i < 6; i++) {
+  const c = new THREE.Mesh(new THREE.CylinderGeometry(.25, .25, .055, 40), coinMat);
+  c.position.set(-2.2 + Math.random() * 7.5, .03, 3.4 + Math.random() * .9); c.rotation.set((Math.random() - .5) * .3, 0, (Math.random() - .5) * .3); c.castShadow = true; scene.add(c);
+}
+
+renderer.render(scene, cam);
+window.done = true;
+</script>
+</body></html>
