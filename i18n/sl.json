@@ -1,0 +1,259 @@
+{
+  "meta": {
+    "title": "RAXDEV — spletne strani, aplikacije in igre po meri",
+    "description": "Studio RAXDEV izdeluje spletne strani, aplikacije in igre po meri. Od prve ideje do zagona in nadgradenj. Odgovor v 24 urah."
+  },
+  "skip": "Preskočite na vsebino",
+  "nav": {
+    "projects": "Projekti",
+    "services": "Storitve",
+    "how": "Kako naročite",
+    "about": "O nas",
+    "contact": "Kontakt",
+    "menu": "Odprite meni",
+    "close": "Zaprite meni",
+    "home": "RAXDEV, na začetek",
+    "main": "Glavna navigacija"
+  },
+  "lang": {
+    "label": "Jezik"
+  },
+  "cta": {
+    "order": "Naročite projekt",
+    "projects": "Oglejte si projekte",
+    "login": "Prijava z Google"
+  },
+  "hero": {
+    "badge": "Sprejemamo nove projekte · odgovor v 24 urah, tudi ob vikendih",
+    "title_html": "Ideje, ki zaživijo <span class=\"accent\">na zaslonu.</span>",
+    "sub": "Izdelujemo spletne strani, aplikacije in igre po meri. Od prve ideje do zagona in nadgradenj, ki si jih zaželite kasneje."
+  },
+  "banner": {
+    "title": "Vse, kar smo ustvarili",
+    "filters": "Filtrirajte izdelke",
+    "pause": "Ustavite pomikanje",
+    "play": "Nadaljujte pomikanje",
+    "empty": "V tej skupini še ni projektov.",
+    "region": "Pasica izdelkov",
+    "left": "Pomaknite levo",
+    "right": "Pomaknite desno",
+    "stage": "Prikaz izdelkov",
+    "live": "Objavljeno",
+    "dev": "V izdelavi",
+    "emptyLive": "V tej skupini še ni objavljenih izdelkov."
+  },
+  "badge": {
+    "beta": "BETA",
+    "live": "LIVE",
+    "soon": "KMALU",
+    "new": "NOVO"
+  },
+  "card": {
+    "open": "Odprite",
+    "soon": "Kmalu",
+    "descSoon": "Opis projekta pripravljamo.",
+    "screen": "Posnetek zaslona projekta",
+    "building": "V IZDELAVI",
+    "details": "Podrobnosti",
+    "more": "Več o projektu"
+  },
+  "featured": {
+    "label": "IZPOSTAVLJENO",
+    "play": "Igrajte zdaj",
+    "more": "Več o igri"
+  },
+  "account": {
+    "title": "En račun za vse igre RAXDEV",
+    "text": "Prijavite se z Google računom in napredek vseh iger se shrani v oblak.",
+    "btn": "Prijava z Google"
+  },
+  "services": {
+    "eyebrow": "STORITVE PO NAROČILU",
+    "title": "Izdelamo vam stran, ki jo znate sami posodabljati.",
+    "text_html": "Vsak projekt je drugačen, zato je <strong>cena po dogovoru</strong>. Natančno jo prejmete v načrtu gradnje, še preden začnemo.",
+    "webT": "Spletne strani",
+    "webD": "Predstavitvene strani in portali, hitri na telefonu in enostavni za urejanje.",
+    "appT": "Aplikacije",
+    "appD": "Aplikacije, ki si jih vaše stranke namestijo na telefon.",
+    "gameT": "Igre",
+    "gameD": "Brskalniške in mobilne igre, od arkad do tycoon simulacij.",
+    "progT": "Programi po dogovoru",
+    "progD": "Orodja za vaše delo: rezervacije, predračuni, interni sistemi.",
+    "price": "Cena po dogovoru"
+  },
+  "how": {
+    "eyebrow": "KAKO NAROČITE",
+    "title": "Od obrazca do zagona v sedmih korakih.",
+    "s1t": "Obrazec",
+    "s1d": "Opišite svoje želje in zahteve.",
+    "s2t": "Odgovor v 24 urah",
+    "s2d": "Pišemo vam ali vas pokličemo, tudi ob vikendih in praznikih.",
+    "s3t": "Sestanek",
+    "s3d": "Uskladimo cilje in podrobnosti.",
+    "s4t": "Načrt gradnje",
+    "s4d": "Čas in cena po dogovoru. Gradnja se začne po vaši potrditvi.",
+    "s5t": "Gradnja",
+    "s5d": "Vmesne verzije za vaš pregled.",
+    "s6t": "Testiranje in zagon",
+    "s6d": "Skupaj preverimo in objavimo.",
+    "s7t": "Nadgradnje",
+    "s7d": "Po vaši želji, kadarkoli. Popravek ali nova želja gre nazaj v gradnjo."
+  },
+  "about": {
+    "eyebrow": "O NAS",
+    "title": "Studio RAXDEV.",
+    "text": "Ustvarjamo spletne strani, aplikacije in igre, ki so lepe na pogled in preproste za uporabo. Vsak projekt vodimo od prve ideje do zagona in ga po želji nadgrajujemo tudi kasneje.",
+    "c1": "Odgovor v 24 urah",
+    "c2": "Načrt pred gradnjo",
+    "c3": "Nadgradnje po želji"
+  },
+  "ref": {
+    "eyebrow": "PRIPOROČITE PRIJATELJA",
+    "title_html": "Vi prejmete <span class=\"accent\">20 %</span>, prijatelj <span class=\"accent\">10 %</span>.",
+    "text": "Ste že opravili storitev z nami? Delite svojo kodo. Prijatelj ob prvem naročilu prejme 10 % popusta, vi pa 20 % popusta za naslednjo storitev, ko on prejme svojo prvo storitev ali produkt.",
+    "note": "Na eno naročilo velja en popust; kuponi se ne seštevajo.",
+    "codeLabel": "Primer kode (za stranke z vsaj eno storitvijo)",
+    "copy": "Kopirajte povezavo",
+    "whatsapp": "WhatsApp",
+    "copied": "Povezava je kopirana.",
+    "demo": "Osebno kodo boste prejeli po prijavi. Na voljo kmalu."
+  },
+  "contact": {
+    "title": "Naročite svoj projekt.",
+    "text": "Opišite svoje želje. Odgovorili vam bomo v 24 urah po e-pošti ali telefonu in se dogovorili za sestanek.",
+    "soon": "kmalu"
+  },
+  "form": {
+    "label": "Obrazec za naročilo",
+    "required": "obvezno",
+    "name": "Ime in priimek",
+    "email": "E-pošta",
+    "phone": "Telefon",
+    "phoneOpt": "(neobvezno)",
+    "phoneReq": "(obvezno za klic)",
+    "reply": "Kako želite odgovor",
+    "replyEmail": "Po e-pošti",
+    "replyCall": "S klicem",
+    "what": "Kaj želite naročiti",
+    "choose": "Izberite …",
+    "whatWeb": "Spletna stran",
+    "whatApp": "Aplikacija",
+    "whatGame": "Igra",
+    "whatProg": "Program po dogovoru",
+    "whatUpgrade": "Nadgradnja obstoječega projekta",
+    "wishes": "Želje in zahteve",
+    "wishesPh": "Namen, ciljna publika, primeri, ki so vam všeč …",
+    "deadline": "Želeni rok",
+    "dlAsap": "Čim prej",
+    "dl1": "1 mesec",
+    "dl23": "2–3 mesece",
+    "dlAny": "Ni pomembno",
+    "budget": "Okvirni proračun",
+    "b1": "do 1.000 €",
+    "b2": "1.000–3.000 €",
+    "b3": "3.000–7.000 €",
+    "b4": "nad 7.000 €",
+    "bUnknown": "Ne vem še",
+    "link": "Povezava do primerov ali datotek",
+    "linkPh": "https://",
+    "ref": "Koda priporočila",
+    "refPh": "npr. RX-7K2Q",
+    "consent_html": "Strinjam se z obdelavo podatkov za odgovor na povpraševanje. <a href=\"zasebnost.html\">Politika zasebnosti</a>",
+    "submit": "Pošljite naročilo",
+    "sending": "Pošiljanje …",
+    "demoNote": "Naročilo boste na koncu poslali po e-pošti.",
+    "errInvalid": "Preverite označena polja.",
+    "errPhone": "Za odgovor s klicem vpišite telefonsko številko.",
+    "errRate": "Naročilo ste pravkar poslali. Novo lahko pošljete čez minuto.",
+    "errSend": "Pošiljanje ni uspelo. Poskusite znova.",
+    "thanksTitle": "Hvala!",
+    "thanksText": "Odgovorili vam bomo v 24 urah po e-pošti ali telefonu, kot ste izbrali.",
+    "again": "Pošljite novo naročilo",
+    "mailTitle": "Še en korak",
+    "mailText": "Naročilo je pripravljeno. Kliknite spodnji gumb in odprl se bo vaš e-poštni program z izpolnjenim sporočilom. Pošljite ga in odgovorili vam bomo v 24 urah.",
+    "mailBtn": "Pošljite po e-pošti"
+  },
+  "footer": {
+    "privacy": "Politika zasebnosti",
+    "top": "Na vrh",
+    "version": "verzija",
+    "rights": "Vse pravice pridržane.",
+    "legal": "Avtorske pravice"
+  },
+  "login": {
+    "title": "Prijava z Google",
+    "text": "Prijava bo na voljo kmalu. Z enim računom boste shranjevali napredek vseh iger RAXDEV v oblak. Do takrat igre shranjujejo napredek v vašem brskalniku.",
+    "close": "Zaprite"
+  },
+  "toast": {
+    "demo": "Demo: ta funkcija bo na voljo kmalu."
+  },
+  "error": {
+    "catalog": "Projektov trenutno ni bilo mogoče naložiti. Osvežite stran."
+  },
+  "view": {
+    "label": "Pogled posnetkov",
+    "desktop": "Računalnik",
+    "mobile": "Telefon"
+  },
+  "theme": {
+    "label": "Barvna tema",
+    "dark": "Temna",
+    "light": "Svetla",
+    "orange": "Oranžna",
+    "green": "Zelena"
+  },
+  "music": {
+    "title": "Glasba",
+    "on": "Vklopite glasbo",
+    "off": "Izklopite glasbo"
+  },
+  "product": {
+    "crumbs": "Projekti",
+    "play": "Igrajte zdaj",
+    "openApp": "Odprite aplikacijo",
+    "soonBtn": "Kmalu na voljo",
+    "similar": "Naročite podoben projekt",
+    "facts": "Na kratko",
+    "about": "O projektu",
+    "features": "Kaj ponuja",
+    "gallery": "Galerija",
+    "galleryHint": "Kliknite sliko za povečavo.",
+    "more": "Še več iz studia RAXDEV",
+    "ctaTitle": "Imate idejo za podoben projekt?",
+    "ctaText": "Izdelamo ga po vaši meri, za telefon in računalnik. Cena po dogovoru.",
+    "status": "Stanje",
+    "statusLive": "Na voljo",
+    "statusSoon": "V pripravi",
+    "version": "Različica",
+    "kind": "Vrsta",
+    "close": "Zaprite",
+    "prev": "Prejšnja slika",
+    "next": "Naslednja slika",
+    "noGallery": "Posnetke pripravljamo.",
+    "notFound": "Projekta ni mogoče najti.",
+    "home": "Na glavno stran"
+  },
+  "vcard": {
+    "eyebrow": "DIGITALNA VIZITKA",
+    "title": "En sken in dostop do vsega.",
+    "text": "Skenirajte kodo s kamero telefona ali shranite naš stik. Vizitko obrnete z vlečenjem ali gumbom.",
+    "style": "Slog vizitke",
+    "metal": "Kovina",
+    "glass": "Steklo",
+    "minimal": "Minimal",
+    "tag": "Spletne strani, aplikacije in igre po meri",
+    "reply": "Odgovor v 24 urah",
+    "qrAlt": "Koda QR za raxdev-apps.github.io",
+    "scan": "Skenirajte",
+    "backTitle": "Ideje, ki zaživijo na zaslonu.",
+    "backServices": "Spletne strani · Aplikacije · Igre · Nadgradnje",
+    "hint": "Povlecite vizitko za obrat.",
+    "flip": "Obrnite",
+    "save": "Shranite stik",
+    "share": "Delite",
+    "download": "Koda QR za tisk",
+    "copied": "Povezava je kopirana.",
+    "shareTitle": "RAXDEV · spletne strani, aplikacije in igre"
+  }
+}

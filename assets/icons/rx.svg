@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F7F4EF"/><stop offset=".55" stop-color="#B3ADA6"/><stop offset="1" stop-color="#E9E3DC"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#14110F"/>
+  <!-- Začasni RX znak; zamenjajte z uradnim logotipom (SVG). -->
+  <path fill="url(#g)" d="M10 16h13.5c6 0 9.5 3.4 9.5 8.6 0 3.9-2 6.6-5.3 7.8L34 48h-7.4l-5.3-14.6H16.8V48H10zm6.8 5.6v6.6h6c2.3 0 3.6-1.2 3.6-3.3s-1.3-3.3-3.6-3.3zM35 16h7.6l4.6 9.4 4.6-9.4H59l-8 15.6L59.4 48h-7.7l-4.5-10-4.6 10h-7.7l8.3-16.4z"/>
+</svg>
