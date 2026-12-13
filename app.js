@@ -87,7 +87,7 @@ function render() {
     <div class="bar"><button type="button" class="home-btn" data-act="home" aria-label="${esc(t('home'))}"><span class="logo">${ic('scissors', 17)}</span><span class="brand">${APP.replace('Receipt', '<b>Receipt</b>')}</span></button>
       <button type="button" class="chip" data-act="modal" data-m="lang" aria-label="${esc(t('lang'))}">${lang.toUpperCase()}</button>
       <button type="button" class="ib" data-act="theme" aria-label="${esc(dark ? t('themeLight') : t('themeDark'))}">${ic(dark ? 'sun' : 'moon', 19)}</button>
-      <button type="button" class="ib" data-act="modal" data-m="settings" aria-label="${esc(t('settings'))}">${ic('gear', 19)}</button></div>
+      <button type="button" class="ib" data-act="modal" data-m="settings" aria-label="${esc(t('settings'))}">${ic('gear', 19)}</button><span data-rx-slot></span></div>
     ${view === 'app' ? `<nav class="steps" aria-label="steps">${steps}</nav>` : ''}</div></header>
   ${view === 'home' ? `<main class="page home">${home()}</main>` : `<main class="wrap page">${[step1, step2, step3, step4][S.step - 1]()}</main>`}
   <div class="bot"><div class="${W}">${view === 'home' ? homeBottom() : bottom()}</div></div>

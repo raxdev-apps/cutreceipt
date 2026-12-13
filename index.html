@@ -32,6 +32,11 @@ a{color:inherit}
 :focus-visible{outline:2px solid var(--cut);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<!-- RAXDEV Cloud: ena Google prijava, meni aplikacij in shranjevanje v oblak (mora biti pred kodo aplikacije) -->
+<script src="/assets/rx-cloud/rx-cloud.js"></script>
+<script>if (window.RXCloud) RXCloud.init({ app: 'cutreceipt', compact: true, size: 38, slot: '[data-rx-slot]', theme: 'bg',
+  keys: ['rz2_state', 'rz2_friends'],
+  isEmpty: function (s) { try { var st = JSON.parse(s.rz2_state || 'null'), f = JSON.parse(s.rz2_friends || '[]'); return !(st && ((st.receipt && st.receipt.items.length) || st.people.length > 1)) && f.length < 2; } catch (e) { return false; } } });</script>
 </head>
 <body>
 <style>
@@ -41,6 +46,7 @@ header.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--b
 .brand{font-weight:800;font-size:19px;letter-spacing:-.025em;flex:1}.brand b{color:var(--cut)}
 .chip{height:32px;padding:0 12px;border-radius:99px;font-size:13px;font-weight:700;background:rgba(127,127,127,.13);color:var(--mute)}
 .ib{width:44px;height:44px;display:grid;place-items:center;border-radius:12px;flex:none}.ib:hover{background:var(--soft)}
+@media(max-width:400px){.bar{gap:2px}.bar .ib{width:38px;height:38px}.bar .chip{padding:0 8px}.bar [data-rx-slot]{margin-left:4px}}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding-bottom:10px}
 .steps button{text-align:left;min-height:30px}.steps button:disabled{opacity:.4}
 .steps i{display:block;height:4px;border-radius:9px;background:var(--line);transition:background .3s}.steps i.on{background:var(--cut)}
